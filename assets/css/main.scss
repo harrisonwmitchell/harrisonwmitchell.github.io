@@ -219,3 +219,26 @@
       margin-bottom: 1rem;
     }
   }
+
+/* Paper entries: coverage links and abstract buttons */
+  .home-research li {
+    margin-bottom: 1.5rem;
+  }
+
+  .home-research .paper__media {
+    margin: 0.15rem 0 0;
+    font-size: 0.85rem;
+  }
+
+  .home-research .paper__media a {
+    color: $dark-gray;
+  }
+
+  .home-research .jmp__abstract {
+    margin-top: 0.5rem;
+  }
+
+  .home-research .jmp__abstract summary {
+    padding: 0.2em 0.8em;
+    font-size: 0.75rem;
+  }
